@@ -17,6 +17,21 @@ RecovrAI is an autonomous, multi-channel AI agent that detects revenue at risk (
 6. **Self-Serve Promise Portal**: If a customer can't pay right now, the fallback checkout portal allows them to click "I need more time" and log a Promise-to-Pay date, pausing the automated cascade until salary day.
 7. **Comprehensive Audit Trail**: Every single money action, API call, LLM decision, and customer interaction is logged immutably in the database for complete transparency.
 
+## 📊 Key Metrics Tracked
+
+RecovrAI continuously monitors and exposes critical business intelligence metrics via the Batch Recovery Report and real-time Dashboard:
+
+- **Financial Impact**: 
+  - `Total Revenue at Risk` (Total value of all failed transactions)
+  - `Total Recovered` (Actual revenue successfully captured post-intervention)
+  - `Recovery Rate %` (ROI metric proving the agent's effectiveness)
+- **Event-Level Conversion rates**:
+  - `Payment Failures` vs. Recovered
+  - `Checkout Abandonment` vs. Recovered
+  - `Subscription Failures` vs. Recovered
+  - `Invoice Overdue` vs. Recovered
+- **Channel Effectiveness (ROI)**: Tracks which intervention method (Email, SMS, WhatsApp, Voice Call, Human Escalation) yields the highest conversion rate, allowing the orchestrator to prioritize cheaper channels before escalating to expensive Twilio Voice calls.
+
 ## 🛠️ Tech Stack
 
 - **Backend**: FastAPI (Python 3.11), SQLAlchemy, SQLite
